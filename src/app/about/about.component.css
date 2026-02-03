@@ -1,0 +1,50 @@
+.page3-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   background-color: #3a85be;
+
+}
+
+.page3-body{
+    margin: 150px auto;
+    width: 70%;
+}
+.page3-body img{
+    max-width: 800px;
+    float: left;
+    margin-right: 30px;
+}
+
+.page3-body p{
+    font-size: 50px;
+    color: black;
+    font-family: sans-serif;
+    font-weight: bold;
+    
+}
+
+.page3-body span {
+    font-size: 17px;
+    color: #fff;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+  }
+  
+  h1 {
+    position: absolute;
+    top: 50%;
+    color: greenyellow;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 100px;
+  }
+
+  @media (max-width: 650px) {
+   h1{
+   font-size: 45px;
+  }
+}

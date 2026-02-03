@@ -1,0 +1,28 @@
+<div class="title">
+  <h1>There Are Products</h1>
+</div>
+
+
+<div class="filter">
+  <label class="category" for="category">Select Category:</label>
+  <select id="category" [(ngModel)]="selectedCategory" (change)="filterData()">
+    <option value="">All Categories</option>
+    <option *ngFor="let category of categories" [value]="category">{{category}}</option>
+  </select>
+</div>
+<section>
+  <div class="main-card">
+    <div *ngFor="let item of filteredHotelData" class="card" [class.selected]="isSelected(item)">
+      <img [src]="item.image" class="card-img-top" [alt]="item.title">
+      <div class="card-body">
+        <h5 class="card-title">{{item.title}}</h5>
+        <h5 class="card-title">{{item.price | currency}}</h5>
+        <a routerLink="details/{{item.id}}" class="btn btn-primary" (click)="selectHotel(item)">Select Product</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+

@@ -1,0 +1,20 @@
+<div class="title">
+  <h1>There Are Orders</h1>
+</div>
+<div class="body">
+  <div class="order-title">Orders:</div>
+  <div class="container">
+    <div *ngFor="let hotel of selectionService.selectedHotels" class="card">
+      <img [src]="hotel.image" class="card-img-top" [alt]="hotel.title">
+      <div class="card-body">
+        <h5 class="card-title">{{ hotel.title }}</h5>
+        <p class="card-text">Item Price: {{ hotel.price }}</p>
+        <button class="btn btn-danger" (click)="deleteHotel(hotel)">Delete</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  
+  
+  
